@@ -20,7 +20,7 @@ CREATE TABLE IF NOT EXISTS notas (
 
 -- Datos de ejemplo
 INSERT INTO estudiantes (nombre, curso, jornada, institucion) VALUES
-('ADRIAN GUNAMPIO BARRIGON', '10° - B', 'MAÑANA', 'IE HERNANDO PALACIOS · PRINCIPAL');
+('JUAN SEBASTIAN NIEVA GONZALEZ', '10° - B', 'MAÑANA', 'IE HERNANDO PALACIOS · PRINCIPAL');
 
 INSERT INTO notas (estudiante_id, asignatura, periodo, nota) VALUES
 (1, 'Matematicas', 1, 4.5),
@@ -48,8 +48,6 @@ INSERT INTO notas (estudiante_id, asignatura, periodo, nota) VALUES
 (1, 'Musica', 1, 4.5),
 (1, 'Musica', 2, 4.0);
 
-
--- 5 estudiantes adicionales
 
 INSERT INTO estudiantes (nombre, curso, jornada, institucion) VALUES
 ('MARIA JOSE MOSQUERA', '10° - B', 'MAÑANA', 'IE HERNANDO PALACIOS · PRINCIPAL'),
